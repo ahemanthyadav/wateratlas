@@ -1,0 +1,61 @@
+col,key,en,unit,lim,lim_lo,kind,cls,card,law
+일반세균,bacteria,General bacteria (plate count),CFU/mL,100,,max,indicator,microbes,1-가
+총대장균군,coliforms,Total coliforms,per 100 mL,,,absent,indicator,microbes,1-나
+대장균_분원성대장균군,ecoli,E. coli / faecal coliforms,per 100 mL,,,absent,health,microbes,1-다
+납,lead,Lead,mg/L,0.01,,max,health,lead,2-가
+불소,fluoride,Fluoride,mg/L,1.5,,max,health,fluoride,2-나
+비소,arsenic,Arsenic,mg/L,0.01,,max,health,arsenic,2-다
+셀레늄,selenium,Selenium,mg/L,0.01,,max,health,metals,2-라
+수은,mercury,Mercury,mg/L,0.001,,max,health,metals,2-마
+시안,cyanide,Cyanide,mg/L,0.01,,max,health,metals,2-바
+크롬,chromium,Chromium,mg/L,0.05,,max,health,metals,2-사
+암모니아성질소,ammonia,Ammonia nitrogen,mg/L,0.5,,max,health,nitrate,2-아
+질산성질소,nitrate,Nitrate nitrogen,mg/L,10,,max,health,nitrate,2-자
+카드뮴,cadmium,Cadmium,mg/L,0.005,,max,health,metals,2-차
+붕소,boron,Boron,mg/L,1.0,,max,health,metals,2-카
+브롬산염,bromate,Bromate,mg/L,0.01,,max,health,dbp,2-타
+우라늄,uranium,Uranium,µg/L,30,,max_groundwater,health,uranium,2-하
+페놀,phenol,Phenol,mg/L,0.005,,max,health,solvents,3-가
+다이아지논,diazinon,Diazinon,mg/L,0.02,,max,health,pesticides,3-나
+파라티온,parathion,Parathion,mg/L,0.06,,max,health,pesticides,3-다
+페니트로티온,fenitrothion,Fenitrothion,mg/L,0.04,,max,health,pesticides,3-라
+카바릴,carbaryl,Carbaryl,mg/L,0.07,,max,health,pesticides,3-마
+1_1_1-트리클로로에탄,tca111,"1,1,1-Trichloroethane",mg/L,0.1,,max,health,solvents,3-바
+테트라클로로에틸렌,pce,Tetrachloroethylene,mg/L,0.01,,max,health,solvents,3-사
+트리클로로에틸렌,tce,Trichloroethylene,mg/L,0.03,,max,health,solvents,3-아
+디클로로메탄,dcm,Dichloromethane,mg/L,0.02,,max,health,solvents,3-자
+벤젠,benzene,Benzene,mg/L,0.01,,max,health,solvents,3-차
+톨루엔,toluene,Toluene,mg/L,0.7,,max,health,solvents,3-카
+에틸벤젠,ethylbenzene,Ethylbenzene,mg/L,0.3,,max,health,solvents,3-타
+크실렌,xylene,Xylene,mg/L,0.5,,max,health,solvents,3-파
+1_1-디클로로에틸렌,dce11,"1,1-Dichloroethylene",mg/L,0.03,,max,health,solvents,3-하
+사염화탄소,ccl4,Carbon tetrachloride,mg/L,0.002,,max,health,solvents,3-거
+1_2-디브로모-3-클로로프로판,dbcp,"1,2-Dibromo-3-chloropropane",mg/L,0.003,,max,health,pesticides,3-너
+1_4-다이옥산,dioxane,"1,4-Dioxane",mg/L,0.05,,max,health,solvents,3-더
+잔류염소,chlorine,Residual chlorine (free),mg/L,4.0,,max,health,chlorine,4-가
+총트리할로메탄,thm,Total trihalomethanes,mg/L,0.1,,max,health,dbp,4-나
+클로로포름,chloroform,Chloroform,mg/L,0.08,,max,health,dbp,4-다
+브로모디클로로메탄,bdcm,Bromodichloromethane,mg/L,0.03,,max,health,dbp,4-라
+디브로모클로로메탄,dbcm,Dibromochloromethane,mg/L,0.1,,max,health,dbp,4-마
+클로랄하이드레이트,chloral,Chloral hydrate,mg/L,0.03,,max,health,dbp,4-바
+디브로모아세토니트릴,dban,Dibromoacetonitrile,mg/L,0.1,,max,health,dbp,4-사
+디클로로아세토니트릴,dcan,Dichloroacetonitrile,mg/L,0.09,,max,health,dbp,4-아
+트리클로로아세토니트릴,tcan,Trichloroacetonitrile,mg/L,0.004,,max,health,dbp,4-자
+할로아세틱에시드,haa,Haloacetic acids,mg/L,0.1,,max,health,dbp,4-차
+포름알데히드,formaldehyde,Formaldehyde,mg/L,0.5,,max,health,dbp,4-카
+경도,hardness,Hardness,mg/L,300,,max,indicator,aesthetic,5-가
+과망간산칼륨소비량,kmno4,Permanganate consumption (organic matter),mg/L,10,,max,indicator,aesthetic,5-나
+냄새,odour,Odour,,,,text,indicator,aesthetic,5-다
+맛,taste,Taste,,,,text,indicator,aesthetic,5-다
+동,copper,Copper,mg/L,1,,max,indicator,aesthetic,5-라
+색도,colour,Colour,degrees,5,,max,indicator,aesthetic,5-마
+세제,detergents,Detergents (anionic surfactants),mg/L,0.5,,max,indicator,aesthetic,5-바
+수소이온농도,ph,pH,,8.5,5.8,range,indicator,aesthetic,5-사
+아연,zinc,Zinc,mg/L,3,,max,indicator,aesthetic,5-아
+염소이온,chloride,Chloride,mg/L,250,,max,indicator,aesthetic,5-자
+증발잔류물,tds,Total dissolved solids (evaporation residue),mg/L,500,,max,indicator,aesthetic,5-차
+철,iron,Iron,mg/L,0.3,,max,indicator,aesthetic,5-카
+망간,manganese,Manganese,mg/L,0.05,,max,indicator,aesthetic,5-타
+탁도,turbidity,Turbidity,NTU,0.5,,max,indicator,aesthetic,5-파
+황산이온,sulfate,Sulfate,mg/L,200,,max,indicator,aesthetic,5-하
+알루미늄,aluminium,Aluminium,mg/L,0.2,,max,indicator,aesthetic,5-거

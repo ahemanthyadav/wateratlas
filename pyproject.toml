@@ -1,0 +1,6 @@
+[project]
+name = "water-atlas"
+version = "0.1.0"
+description = "Public drinking-water supply data for every US county: database + map"
+requires-python = ">=3.11"
+dependencies = ["duckdb>=1.1"]

@@ -1,0 +1,17 @@
+sido,key,ko,aliases,en,whole
+11,seoul,서울특별시,,Seoul,true
+12,jeonnam,전남광주통합특별시,전라남도,Jeonnam-Gwangju,false
+26,busan,부산광역시,,Busan,true
+27,daegu,대구광역시,,Daegu,true
+28,incheon,인천광역시,,Incheon,true
+30,daejeon,대전광역시,,Daejeon,true
+31,ulsan,울산광역시,,Ulsan,true
+36,sejong,세종특별자치시,,Sejong,true
+41,gyeonggi,경기도,,Gyeonggi,false
+43,chungbuk,충청북도,,North Chungcheong,false
+44,chungnam,충청남도,,South Chungcheong,false
+47,gyeongbuk,경상북도,,North Gyeongsang,false
+48,gyeongnam,경상남도,,South Gyeongsang,false
+50,jeju,제주특별자치도,,Jeju,true
+51,gangwon,강원특별자치도,강원도,Gangwon,false
+52,jeonbuk,전북특별자치도,전라북도,North Jeolla,false
