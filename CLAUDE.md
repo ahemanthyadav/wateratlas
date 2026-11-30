@@ -97,7 +97,7 @@ sources -> data/raw/ (+ data/snapshots/) -> data/water.duckdb -> site/static/v1/
 - Areas are in square degrees: only valid for same-place ratios, which is all the code uses.
 - In Svelte pages, wrap `ui.show…()` calls in `untrack` inside the `$effect`, or the effect re-runs whenever the map writes back to `ui`.
 - `pbf` v5 exports `PbfReader` (no default export); `@mapbox/vector-tile` v3 is ESM with named exports.
-- `git mv -k` on an untracked file exits 0 without moving it; nothing here is committed yet, so use plain `mv`.
+- The repo is public on GitHub (`git@github.com:ahemanthyadav/wateratlas.git`, branch `main`, first pushed 2026-11-29). `data/`, `site/static/v1/`, `site/build/` and `*.duckdb` are git-ignored; never commit data, keys or tokens.
 - `vite preview` with `PRERENDER=none` returns an error page for `/county/…` links; that is an artefact of the quick build, not a bug.
 - Headless Chromium needs the SwiftShader flags in `tests/smoke.py` to get a WebGL context.
 - `vite preview` renders non-pre-rendered pages on the server, so it can disagree with a static host (it returns "Not found" for India districts past the pre-render cap). To test like Cloudflare, serve `site/build` with a static server that falls back to `404.html`.

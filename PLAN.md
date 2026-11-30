@@ -308,7 +308,7 @@ installed to the home screen, which is why stage 2 matters.
 
 Decided 2026-11-26:
 - **Source scope: all.** Federal, state databases and utility annual reports (Phase 4).
-- **Public repo; refresh on GitHub Actions.**
+- **Public repo; refresh on GitHub Actions.** Repo live at https://github.com/ahemanthyadav/wateratlas (2026-11-29).
 - **Alerts backend home: deferred** until alerts work starts (Rust on Coolify, or Workers).
 
 - **Hosting: Cloudflare Pages (site) + R2 (tiles, data).** Recorded in `PLACEMENT.md`.
