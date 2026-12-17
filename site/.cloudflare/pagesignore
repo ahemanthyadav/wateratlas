@@ -1,0 +1,4 @@
+# Cloudflare Pages: exclude /v1/ data files from the deployment.
+# The ~224k /v1/ data files live on R2 and are served via VITE_DATA_BASE.
+# Only the static site HTML, JS, CSS, and the 404.html fallback go to Pages.
+v1/

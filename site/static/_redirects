@@ -1,0 +1,7 @@
+# Cloudflare Pages SPA fallback.
+# Pre-rendered pages (counties, states, larger utilities) are served directly.
+# Everything else (small utilities, client-side routes) falls back to 404.html
+# with a 404 status; the SvelteKit client router then renders the page from
+# the /v1/ data file matching the URL. This is how ~39,700 small utilities
+# work without being pre-rendered.
+/*    /404.html   404

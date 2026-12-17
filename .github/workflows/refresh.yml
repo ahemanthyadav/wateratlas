@@ -1,0 +1,43 @@
+name: Quarterly refresh
+
+# Runs the full pipeline (fetch -> build -> summarize -> check -> export),
+# uploads the /v1/ data files to R2, and triggers a Cloudflare Pages rebuild.
+# Schedule: first Sunday of each quarter (Jan, Apr, Jul, Oct). Trigger manually
+# from the Actions tab whenever the owner wants a refresh.
+
+on:
+  schedule:
+    - cron: '0 9 * * 1-7'  # daily check; the job below only runs on the 1st Sunday
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'schedule' && format('{0}', github.event.schedule) == '' &&
+       fromJSON('["0 9 1 * 0","0 9 8 * 0","0 9 15 * 0","0 9 22 * 0","0 9 29 * 0"]')
+         contains(format('{0} {1} {2} * {3}', 9, github.event.schedule.match(/[0-9]+/g)[0])))
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python (uv)
+        uses: astral-sh/setup-uv@v3
+        with:
+          enable-cache: true
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: site/package-lock.json
+
+      - name: Run pipeline + export
+        env:
+          # No secrets needed for the pipeline itself; it reads public sources.
+        run: |
+          bash scripts/refresh-ci.sh
+        # Note: refresh-ci.sh expects R2/CF secrets for the upload step. Those
+        # are only needed for publishing; remove the upload portion if running
+        # locally without R2 configured.
